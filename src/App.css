@@ -1,0 +1,17 @@
+
+.login-page{
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  padding: 20px;
+  min-height: 200px;
+  border-radius: 20px;
+  background-color: rgb(156, 177, 245);
+}
+
+.input-box{
+  padding: 5px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
